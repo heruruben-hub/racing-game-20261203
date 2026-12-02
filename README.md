@@ -1,5 +1,9 @@
 # Saffron Circuit GP
 
+[![make.fun bounty](https://make.fun/badge/best-racing-game-20261202-2000.svg)](https://make.fun/c/best-racing-game-20261202-2000)
+[![rank](https://make.fun/badge/best-racing-game-20261202-2000/heruruben-hub/racing-game-20261203/rank.svg)](https://make.fun/c/best-racing-game-20261202-2000)
+[![reward](https://make.fun/badge/best-racing-game-20261202-2000/heruruben-hub/racing-game-20261203/reward.svg)](https://make.fun/c/best-racing-game-20261202-2000)
+
 A tiny grand prix in the browser: three laps, six cars, one hand-drawn
 circuit through the saffron fields. You start last. Brake late into
 Turn 1 (Lantern), thread the Dipper esses, survive the Hairpin, and
