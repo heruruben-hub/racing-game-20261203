@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Saffron Circuit GP — a tiny grand prix</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<main id="stage">
+  <canvas id="game" width="1280" height="800" aria-label="Saffron Circuit GP racing game"></canvas>
+
+  <div id="toolbar" role="group" aria-label="Race controls">
+    <button id="btn-start" type="button">▶ Start race</button>
+    <button id="btn-pause" type="button">⏸ Pause</button>
+    <button id="btn-restart" type="button">↺ Restart</button>
+    <button id="btn-help" type="button">? How to play</button>
+  </div>
+
+  <section id="panel-title" class="panel">
+    <p class="kicker">A TINY GRAND PRIX · 3 LAPS · 6 CARS</p>
+    <h1>Saffron Circuit GP</h1>
+    <p class="lede">Out-brake five rivals around the saffron fields: a fast home straight,
+      a tightening Turn&nbsp;1, the Dipper esses and one very honest hairpin.
+      Grass is slow, kerbs are brave, and the chequered line only counts
+      after every checkpoint.</p>
+    <ul class="controls">
+      <li><kbd>W</kbd><kbd>↑</kbd> accelerate</li>
+      <li><kbd>S</kbd><kbd>↓</kbd> brake / reverse</li>
+      <li><kbd>A</kbd><kbd>D</kbd> or <kbd>←</kbd><kbd>→</kbd> steer</li>
+      <li><kbd>Space</kbd> handbrake drift</li>
+      <li><kbd>P</kbd> pause · <kbd>R</kbd> restart · <kbd>M</kbd> mute</li>
+    </ul>
+    <button id="btn-race" class="big" type="button">🏁 To the grid</button>
+    <p class="fine">Keyboard + mouse · no downloads · best lap is remembered for the session</p>
+  </section>
+
+  <section id="panel-results" class="panel hidden">
+    <p class="kicker">CHEQUERED FLAG</p>
+    <h2 id="results-title">Race finished</h2>
+    <ol id="results-list"></ol>
+    <p id="results-summary" class="lede"></p>
+    <button id="btn-again" class="big" type="button">↺ Play again</button>
+  </section>
+
+  <section id="panel-pause" class="panel small hidden">
+    <h2>Paused</h2>
+    <p class="lede">The saffron waits for no one — except now.</p>
+    <button id="btn-resume" class="big" type="button">▶ Resume</button>
+  </section>
+</main>
+<script type="module" src="src/main.js"></script>
+</body>
+</html>
